@@ -1,0 +1,10 @@
+--- /Users/zmz/Projects/Obsidian-Space/Dustless.land/.agents/skills/markdown-formatter-zh/validation/runs/20260308-182433-agent-fallback-test/source-copy.md	2026-03-08 18:24:33
++++ /Users/zmz/Projects/Obsidian-Space/Dustless.land/.agents/skills/markdown-formatter-zh/validation/runs/20260308-182433-agent-fallback-test/fix-input.md	2026-03-08 18:24:37
+@@ -1,6 +1,6 @@
+ # Test
+ 
+-``` 
++```
+ code
+ ```
+ 

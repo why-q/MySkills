@@ -1,0 +1,3 @@
+interface:
+  display_name: "Markdown Formatter Core"
+  short_description: "Shared scripts and profiles for markdown formatter skills"

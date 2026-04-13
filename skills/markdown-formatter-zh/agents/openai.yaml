@@ -1,0 +1,3 @@
+interface:
+  display_name: "Markdown Formatter ZH"
+  short_description: "Lint and fix Chinese/mixed Markdown with CJK rules"

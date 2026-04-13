@@ -1,0 +1,3 @@
+interface:
+  display_name: "Markdown Formatter EN"
+  short_description: "Lint and fix English Markdown with standard rules"

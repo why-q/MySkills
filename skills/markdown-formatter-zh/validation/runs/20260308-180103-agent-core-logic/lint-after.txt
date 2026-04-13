@@ -1,0 +1,15 @@
+markdownlint-cli2 v0.21.0 (markdownlint v0.40.0)
+Finding: /Users/zmz/Projects/Obsidian-Space/Dustless.land/.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/fix-input.md
+Linting: 1 file(s)
+Summary: 7 error(s)
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/fix-input.md:14 error MD001/heading-increment Heading levels should only increment by one level at a time [Expected: h2; Actual: h3]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/fix-input.md:26:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/fix-input.md:29:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/fix-input.md:153 error MD040/fenced-code-language Fenced code blocks should have a language specified [Context: "```"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/fix-input.md:189 error MD028/no-blanks-blockquote Blank line inside blockquote
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/fix-input.md:195 error MD028/no-blanks-blockquote Blank line inside blockquote
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/fix-input.md:202 error MD040/fenced-code-language Fenced code blocks should have a language specified [Context: "```"]
+[32m.[39m
+No issues found.
+AutoCorrect spend time: [90m20.251ms[39m
+

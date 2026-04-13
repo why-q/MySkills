@@ -1,0 +1,11 @@
+markdownlint-cli2 v0.21.0 (markdownlint v0.40.0)
+Finding: /Users/zmz/Projects/Obsidian-Space/Dustless.land/.agents/skills/markdown-formatter-zh/validation/runs/20260308-182433-agent-fallback-test/lint-input.md
+Linting: 1 file(s)
+Summary: 3 error(s)
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-182433-agent-fallback-test/lint-input.md:3:4 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-182433-agent-fallback-test/lint-input.md:3 error MD040/fenced-code-language Fenced code blocks should have a language specified [Context: "``` "]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-182433-agent-fallback-test/lint-input.md:7:1 error MD042/no-empty-links No empty links [Context: "[]()"]
+[32m.[39m
+No issues found.
+AutoCorrect spend time: [90m11.368ms[39m
+

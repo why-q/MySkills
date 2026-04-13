@@ -1,0 +1,110 @@
+markdownlint-cli2 v0.21.0 (markdownlint v0.40.0)
+Finding: /Users/zmz/Projects/Obsidian-Space/Dustless.land/.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md
+Linting: 1 file(s)
+Summary: 45 error(s)
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:14 error MD001/heading-increment Heading levels should only increment by one level at a time [Expected: h2; Actual: h3]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:26:1 error MD007/ul-indent Unordered list indentation [Expected: 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:26:1 error MD010/no-hard-tabs Hard tabs [Column: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:29:1 error MD007/ul-indent Unordered list indentation [Expected: 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:29:1 error MD010/no-hard-tabs Hard tabs [Column: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:82:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:84:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:94:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:96:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:98:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:108:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:117:139 error MD037/no-space-in-emphasis Spaces inside emphasis markers [Context: "** 工"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:134:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:138:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:146:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:153 error MD040/fenced-code-language Fenced code blocks should have a language specified [Context: "```"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:175:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 2; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:176:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 3; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:187:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:189 error MD028/no-blanks-blockquote Blank line inside blockquote
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:191:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:193:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:195 error MD028/no-blanks-blockquote Blank line inside blockquote
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:202 error MD040/fenced-code-language Fenced code blocks should have a language specified [Context: "```"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:237:107 error MD037/no-space-in-emphasis Spaces inside emphasis markers [Context: "** “"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:248:78 error MD037/no-space-in-emphasis Spaces inside emphasis markers [Context: "** “"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:281:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 2; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:316:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 2; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:317:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 3; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:318:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 4; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:319:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 5; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:339:64 error MD037/no-space-in-emphasis Spaces inside emphasis markers [Context: "** 不"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:375:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 2; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:377:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 3; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:393:161 error MD037/no-space-in-emphasis Spaces inside emphasis markers [Context: "** 策"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:422:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 2; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:426:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 3; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:430:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 4; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:434:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 5; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:446:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 2; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:448:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 3; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:454:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 4; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:456:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 5; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:458:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 6; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:460:93 error MD047/single-trailing-newline Files should end with a single newline character
+[31m.[39m
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:12:18
+[31m-[39m[31m2[39m[31m0[39m[31m2[39m[31m5[39m[31m年[39m[31m1[39m[31m0[39m[31m月[39m[31m1[39m[31m8[39m[31m日[39m[31m [39m[31m1[39m[31m5[39m[31m:[39m[31m1[39m[31m6[39m
+[32m+[39m[32m2[39m[32m0[39m[32m2[39m[32m5[39m[30;42m [0m[32m年[39m[30;42m [0m[32m1[39m[32m0[39m[30;42m [0m[32m月[39m[30;42m [0m[32m1[39m[32m8[39m[30;42m [0m[32m日[39m[32m [39m[32m1[39m[32m5[39m[32m:[39m[32m1[39m[32m6[39m
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:63:1
+[31m-[39m[31m而[39m[31m要[39m[31m理[39m[31m解[39m[31m这[39m[31m套[39m[31m流[39m[31m程[39m[31m是[39m[31m如[39m[31m何[39m[31m在[39m[31mA[39m[31mI[39m[31m身[39m[31m上[39m[31m一[39m[31m步[39m[31m步[39m[31m建[39m[31m立[39m[31m起[39m[31m来[39m[31m的[39m[31m，[39m[31m我[39m[31m们[39m[31m不[39m[31m妨[39m[31m从[39m[31m学[39m[31m霸[39m[31m“[39m[31m小[39m[31m明[39m[31m”[39m[31m的[39m[31m成[39m[31m长[39m[31m史[39m[31m说[39m[31m起[39m[31m。[39m
+[32m+[39m[32m而[39m[32m要[39m[32m理[39m[32m解[39m[32m这[39m[32m套[39m[32m流[39m[32m程[39m[32m是[39m[32m如[39m[32m何[39m[32m在[39m[30;42m [0m[32mA[39m[32mI[39m[30;42m [0m[32m身[39m[32m上[39m[32m一[39m[32m步[39m[32m步[39m[32m建[39m[32m立[39m[32m起[39m[32m来[39m[32m的[39m[32m，[39m[32m我[39m[32m们[39m[32m不[39m[32m妨[39m[32m从[39m[32m学[39m[32m霸[39m[32m“[39m[32m小[39m[32m明[39m[32m”[39m[32m的[39m[32m成[39m[32m长[39m[32m史[39m[32m说[39m[32m起[39m[32m。[39m
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:83:1
+[31m-[39m[31m>[39m[31m [39m[31mC[39m[31mo[39m[31mT[39m[31m是[39m[31m第[39m[31m一[39m[31m个[39m[31m、[39m[31m也[39m[31m是[39m[31m最[39m[31m基[39m[31m础[39m[31m的[39m
+[32m+[39m[32m>[39m[32m [39m[32mC[39m[32mo[39m[32mT[39m[30;42m [0m[32m是[39m[32m第[39m[32m一[39m[32m个[39m[32m、[39m[32m也[39m[32m是[39m[32m最[39m[32m基[39m[32m础[39m[32m的[39m
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:125:34
+[31m-[39m[31m的[39m[31m环[39m[31m节[39m[31m：[39m[31m“[39m[31m原[39m[31m来[39m[31m最[39m[31m新[39m[31m的[39m[31m数[39m[31m据[39m[31m是[39m[31mX[39m[31mX[39m[31m%[39m[31m，[39m[31m主[39m[31m要[39m[31m增[39m[31m长[39m[31m动[39m[31m力[39m[31m来[39m[31m自[39m[31m二[39m[31m线[39m[31m城[39m[31m市[39m[31m，[39m[31m并[39m[31m且[39m[31m某[39m[31m项[39m[31m技[39m[31m术[39m[31m革[39m[31m新[39m[31m是[39m[31m关[39m[31m键[39m[31m变[39m[31m量[39m[31m。[39m[31m现[39m[31m在[39m[31m，[39m[31m我[39m[31m可[39m[31m以[39m[31m基[39m[31m于[39m[31m这[39m[31m些[39m[31m事[39m[31m实[39m[31m进[39m[31m行[39m[31m分[39m[31m析[39m[31m和[39m[31m论[39m[31m证[39m[31m了[39m[31m。[39m[31m”[39m
+[32m+[39m[32m的[39m[32m环[39m[32m节[39m[32m：[39m[32m“[39m[32m原[39m[32m来[39m[32m最[39m[32m新[39m[32m的[39m[32m数[39m[32m据[39m[32m是[39m[30;42m [0m[32mX[39m[32mX[39m[32m%[39m[32m，[39m[32m主[39m[32m要[39m[32m增[39m[32m长[39m[32m动[39m[32m力[39m[32m来[39m[32m自[39m[32m二[39m[32m线[39m[32m城[39m[32m市[39m[32m，[39m[32m并[39m[32m且[39m[32m某[39m[32m项[39m[32m技[39m[32m术[39m[32m革[39m[32m新[39m[32m是[39m[32m关[39m[32m键[39m[32m变[39m[32m量[39m[32m。[39m[32m现[39m[32m在[39m[32m，[39m[32m我[39m[32m可[39m[32m以[39m[32m基[39m[32m于[39m[32m这[39m[32m些[39m[32m事[39m[32m实[39m[32m进[39m[32m行[39m[32m分[39m[32m析[39m[32m和[39m[32m论[39m[32m证[39m[32m了[39m[32m。[39m[32m”[39m
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:176:18
+[31m-[39m[31m：[39m[31m那[39m[31m个[39m[31m“[39m[31m1[39m[31m5[39m[31m0[39m[31m0[39m[31m元[39m[31m”[39m[31m的[39m[31m预[39m[31m算[39m[31m，[39m[31m只[39m[31m是[39m[31m一[39m[31m个[39m[31m模[39m[31m糊[39m[31m的[39m[31m概[39m[31m数[39m[31m，[39m[31m你[39m[31m无[39m[31m法[39m[31m信[39m[31m任[39m[31m它[39m[31m，[39m[31m更[39m[31m无[39m[31m法[39m[31m基[39m[31m于[39m[31m它[39m[31m做[39m[31m出[39m[31m任[39m[31m何[39m[31m决[39m[31m策[39m[31m。[39m
+[32m+[39m[32m：[39m[32m那[39m[32m个[39m[32m“[39m[32m1[39m[32m5[39m[32m0[39m[32m0[39m[30;42m [0m[32m元[39m[32m”[39m[32m的[39m[32m预[39m[32m算[39m[32m，[39m[32m只[39m[32m是[39m[32m一[39m[32m个[39m[32m模[39m[32m糊[39m[32m的[39m[32m概[39m[32m数[39m[32m，[39m[32m你[39m[32m无[39m[32m法[39m[32m信[39m[32m任[39m[32m它[39m[32m，[39m[32m更[39m[32m无[39m[32m法[39m[32m基[39m[32m于[39m[32m它[39m[32m做[39m[32m出[39m[32m任[39m[32m何[39m[32m决[39m[32m策[39m[32m。[39m
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:196:50
+[31m-[39m[31m动[39m[31m态[39m[31m调[39m[31m整[39m[31m计[39m[31m划[39m[31m([39m[31mR[39m[31me[39m[31m-[39m[31mp[39m[31ml[39m[31ma[39m[31mn[39m[31mn[39m[31mi[39m[31mn[39m[31mg[39m[31m)[39m
+[32m+[39m[32m动[39m[32m态[39m[32m调[39m[32m整[39m[32m计[39m[32m划[39m[30;42m [0m[32m([39m[32mR[39m[32me[39m[32m-[39m[32mp[39m[32ml[39m[32ma[39m[32mn[39m[32mn[39m[32mi[39m[32mn[39m[32mg[39m[32m)[39m
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:215:1
+[31m-[39m[31m这[39m[31m时[39m[31m候[39m[31m再[39m[31m回[39m[31m看[39m[31m，[39m[31mC[39m[31mh[39m[31ma[39m[31mt[39m[31mb[39m[31mo[39m[31mt[39m[31m与[39m[31mA[39m[31mg[39m[31me[39m[31mn[39m[31mt[39m[31m的[39m[31m天[39m[31m壤[39m[31m之[39m[31m别[39m[31m已[39m[31m无[39m[31m需[39m[31m多[39m[31m言[39m[31m。[39m
+[32m+[39m[32m这[39m[32m时[39m[32m候[39m[32m再[39m[32m回[39m[32m看[39m[32m，[39m[32mC[39m[32mh[39m[32ma[39m[32mt[39m[32mb[39m[32mo[39m[32mt[39m[30;42m [0m[32m与[39m[30;42m [0m[32mA[39m[32mg[39m[32me[39m[32mn[39m[32mt[39m[30;42m [0m[32m的[39m[32m天[39m[32m壤[39m[32m之[39m[32m别[39m[32m已[39m[32m无[39m[32m需[39m[32m多[39m[32m言[39m[32m。[39m
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:295:26
+[31m-[39m[31m：[39m[31m它[39m[31m解[39m[31m释[39m[31m了[39m[31m系[39m[31m统[39m[31m如[39m[31m何[39m[31m通[39m[31m过[39m[31m反[39m[31m馈[39m[31m来[39m[31m达[39m[31m成[39m[31m目[39m[31m标[39m[31m，[39m[31m体[39m[31m现[39m[31m了[39m[31m [39m[31mA[39m[31mg[39m[31me[39m[31mn[39m[31mt[39m[30;41m [0m[31m“[39m[31m逼[39m[31m近[39m[31m”[39m[31m解[39m[31m决[39m[31m方[39m[31m案[39m[31m的[39m[31m过[39m[31m程[39m[31m。[39m
+[32m+[39m[32m：[39m[32m它[39m[32m解[39m[32m释[39m[32m了[39m[32m系[39m[32m统[39m[32m如[39m[32m何[39m[32m通[39m[32m过[39m[32m反[39m[32m馈[39m[32m来[39m[32m达[39m[32m成[39m[32m目[39m[32m标[39m[32m，[39m[32m体[39m[32m现[39m[32m了[39m[32m [39m[32mA[39m[32mg[39m[32me[39m[32mn[39m[32mt[39m[32m“[39m[32m逼[39m[32m近[39m[32m”[39m[32m解[39m[32m决[39m[32m方[39m[32m案[39m[32m的[39m[32m过[39m[32m程[39m[32m。[39m
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:296:33
+[31m-[39m[31m：[39m[31m它[39m[31m解[39m[31m释[39m[31m了[39m[31m信[39m[31m息[39m[31m与[39m[31m不[39m[31m确[39m[31m定[39m[31m性[39m[31m的[39m[31m关[39m[31m系[39m[31m，[39m[31m体[39m[31m现[39m[31m了[39m[31m [39m[31mA[39m[31mg[39m[31me[39m[31mn[39m[31mt[39m[30;41m [0m[31m“[39m[31m探[39m[31m索[39m[31m”[39m[31m问[39m[31m题[39m[31m空[39m[31m间[39m[31m的[39m[31m过[39m[31m程[39m[31m。[39m
+[32m+[39m[32m：[39m[32m它[39m[32m解[39m[32m释[39m[32m了[39m[32m信[39m[32m息[39m[32m与[39m[32m不[39m[32m确[39m[32m定[39m[32m性[39m[32m的[39m[32m关[39m[32m系[39m[32m，[39m[32m体[39m[32m现[39m[32m了[39m[32m [39m[32mA[39m[32mg[39m[32me[39m[32mn[39m[32mt[39m[32m“[39m[32m探[39m[32m索[39m[32m”[39m[32m问[39m[32m题[39m[32m空[39m[32m间[39m[32m的[39m[32m过[39m[32m程[39m[32m。[39m
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:390:123
+[31m-[39m[31m范[39m[31m式[39m[31m会[39m[31m更[39m[31m高[39m[31m效[39m[31m。[39m[30;41m [0m[31m这[39m[31m类[39m[31m [39m[31mA[39m[31mg[39m[31me[39m[31mn[39m[31mt[39m[31m [39m[31m省[39m[31m去[39m[31m了[39m[31m显[39m[31m式[39m[31m的[39m[31m”[39m[31m思[39m[31m考[39m[31m”[39m[31m文[39m[31m本[39m[31m生[39m[31m成[39m[31m环[39m[31m节[39m[31m，[39m[31m直[39m[31m接[39m[31m输[39m[31m出[39m[31m结[39m[31m构[39m[31m化[39m[31m的[39m[31m函[39m[31m数[39m[31m调[39m[31m用[39m[31m指[39m[31m令[39m[31m，[39m[31m显[39m[31m著[39m[31m降[39m[31m低[39m[31m了[39m[31m [39m[31mt[39m[31mo[39m[31mk[39m[31me[39m[31mn[39m[31m [39m[31m消[39m[31m耗[39m[31m和[39m[31m端[39m[31m到[39m[31m端[39m[31m延[39m[31m迟[39m[31m，[39m[31m是[39m[31m架[39m[31m构[39m[31m师[39m[31m在[39m[31m设[39m[31m计[39m[31m流[39m[31m程[39m[31m时[39m[31m进[39m[31m行[39m[31m的[39m[31m第[39m[31m一[39m[31m层[39m[31m性[39m[31m能[39m[31m优[39m[31m化[39m[31m。[39m
+[32m+[39m[32m范[39m[32m式[39m[32m会[39m[32m更[39m[32m高[39m[32m效[39m[32m。[39m[32m这[39m[32m类[39m[32m [39m[32mA[39m[32mg[39m[32me[39m[32mn[39m[32mt[39m[32m [39m[32m省[39m[32m去[39m[32m了[39m[32m显[39m[32m式[39m[32m的[39m[32m”[39m[32m思[39m[32m考[39m[32m”[39m[32m文[39m[32m本[39m[32m生[39m[32m成[39m[32m环[39m[32m节[39m[32m，[39m[32m直[39m[32m接[39m[32m输[39m[32m出[39m[32m结[39m[32m构[39m[32m化[39m[32m的[39m[32m函[39m[32m数[39m[32m调[39m[32m用[39m[32m指[39m[32m令[39m[32m，[39m[32m显[39m[32m著[39m[32m降[39m[32m低[39m[32m了[39m[32m [39m[32mt[39m[32mo[39m[32mk[39m[32me[39m[32mn[39m[32m [39m[32m消[39m[32m耗[39m[32m和[39m[32m端[39m[32m到[39m[32m端[39m[32m延[39m[32m迟[39m[32m，[39m[32m是[39m[32m架[39m[32m构[39m[32m师[39m[32m在[39m[32m设[39m[32m计[39m[32m流[39m[32m程[39m[32m时[39m[32m进[39m[32m行[39m[32m的[39m[32m第[39m[32m一[39m[32m层[39m[32m性[39m[32m能[39m[32m优[39m[32m化[39m[32m。[39m
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:391:169
+[31m-[39m[31m。[39m[30;41m [0m[31m它[39m[31m利[39m[31m用[39m[31m异[39m[31m步[39m[31m [39m[31mI[39m[31m/[39m[31mO[39m[31m [39m[31m([39m
+[32m+[39m[32m。[39m[32m它[39m[32m利[39m[32m用[39m[32m异[39m[32m步[39m[32m [39m[32mI[39m[32m/[39m[32mO[39m[32m [39m[32m([39m
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:400:74
+[31m-[39m[31mA[39m[31mn[39m[31mt[39m[31mh[39m[31mr[39m[31mo[39m[31mp[39m[31mi[39m[31mc[39m[31m [39m[31m最[39m[31m新[39m[31m发[39m[31m布[39m[31m的[39m[30;41m [0m[31m“[39m[31mS[39m[31mk[39m[31mi[39m[31ml[39m[31ml[39m[31ms[39m[31m”[39m[30;41m [0m[31m功[39m[31m能[39m
+[32m+[39m[32mA[39m[32mn[39m[32mt[39m[32mh[39m[32mr[39m[32mo[39m[32mp[39m[32mi[39m[32mc[39m[32m [39m[32m最[39m[32m新[39m[32m发[39m[32m布[39m[32m的[39m[32m“[39m[32mS[39m[32mk[39m[32mi[39m[32ml[39m[32ml[39m[32ms[39m[32m”[39m[32m功[39m[32m能[39m
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:446:10
+[31m-[39m[31m核[39m[31m心[39m[31m思[39m[31m想[39m[31m：[39m[31m”[39m[31mL[39m[31mL[39m[31mM[39m[31m [39m[31m操[39m[31m作[39m[31m系[39m[31m统[39m[31m”[39m[30;41m [0m[31mb[39m[31my[39m[31m [39m[31mA[39m[31mn[39m[31md[39m[31mr[39m[31me[39m[31mj[39m[31m [39m[31mK[39m[31ma[39m[31mr[39m[31mp[39m[31ma[39m[31mt[39m[31mh[39m[31my[39m
+[32m+[39m[32m核[39m[32m心[39m[32m思[39m[32m想[39m[32m：[39m[32m”[39m[32mL[39m[32mL[39m[32mM[39m[32m [39m[32m操[39m[32m作[39m[32m系[39m[32m统[39m[32m”[39m[32mb[39m[32my[39m[32m [39m[32mA[39m[32mn[39m[32md[39m[32mr[39m[32me[39m[32mj[39m[32m [39m[32mK[39m[32ma[39m[32mr[39m[32mp[39m[32ma[39m[32mt[39m[32mh[39m[32my[39m
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:457:58
+[31m-[39m[31mA[39m[31mn[39m[31mt[39m[31mh[39m[31mr[39m[31mo[39m[31mp[39m[31mi[39m[31mc[39m[31m [39m[31m的[39m[30;41m [0m[31m“[39m[31mS[39m[31mk[39m[31mi[39m[31ml[39m[31ml[39m[31ms[39m[31m”[39m[30;41m [0m[31m功[39m[31m能[39m[31m [39m[31m([39m
+[32m+[39m[32mA[39m[32mn[39m[32mt[39m[32mh[39m[32mr[39m[32mo[39m[32mp[39m[32mi[39m[32mc[39m[32m [39m[32m的[39m[32m“[39m[32mS[39m[32mk[39m[32mi[39m[32ml[39m[32ml[39m[32ms[39m[32m”[39m[32m功[39m[32m能[39m[32m [39m[32m([39m
+
+
+[31mError: 14[39m, [33mWarning: 0[39m
+AutoCorrect spend time: [90m24.55ms[39m
+

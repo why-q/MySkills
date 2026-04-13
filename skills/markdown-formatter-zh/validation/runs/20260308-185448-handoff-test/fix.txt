@@ -1,0 +1,23 @@
+markdownlint-cli2 v0.21.0 (markdownlint v0.40.0)
+Finding: /Users/zmz/Projects/Obsidian-Space/Dustless.land/.agents/skills/markdown-formatter-zh/validation/runs/20260308-185448-handoff-test/fix-input.md
+Linting: 1 file(s)
+Summary: 2 error(s)
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185448-handoff-test/fix-input.md:3 error MD040/fenced-code-language Fenced code blocks should have a language specified [Context: "```"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185448-handoff-test/fix-input.md:7:1 error MD042/no-empty-links No empty links [Context: "[]()"]
+[32m.[39m
+AutoCorrect spend time: [90m3.027ms[39m
+
+markdownlint-cli2 v0.21.0 (markdownlint v0.40.0)
+Finding: /Users/zmz/Projects/Obsidian-Space/Dustless.land/.agents/skills/markdown-formatter-zh/validation/runs/20260308-185448-handoff-test/fix-input.md
+Linting: 1 file(s)
+Summary: 2 error(s)
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185448-handoff-test/fix-input.md:3 error MD040/fenced-code-language Fenced code blocks should have a language specified [Context: "```"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185448-handoff-test/fix-input.md:7:1 error MD042/no-empty-links No empty links [Context: "[]()"]
+[32m.[39m
+No issues found.
+AutoCorrect spend time: [90m1.922ms[39m
+
+zh profile note:
+- AutoCorrect fixed deterministic CJK issues.
+- Remaining issues require manual edits to the Markdown content.
+- After manual edits, run lint_markdown.sh --profile zh again.

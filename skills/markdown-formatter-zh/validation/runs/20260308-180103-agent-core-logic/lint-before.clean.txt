@@ -1,0 +1,110 @@
+markdownlint-cli2 v0.21.0 (markdownlint v0.40.0)
+Finding: /Users/zmz/Projects/Obsidian-Space/Dustless.land/.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md
+Linting: 1 file(s)
+Summary: 45 error(s)
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:14 error MD001/heading-increment Heading levels should only increment by one level at a time [Expected: h2; Actual: h3]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:26:1 error MD007/ul-indent Unordered list indentation [Expected: 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:26:1 error MD010/no-hard-tabs Hard tabs [Column: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:29:1 error MD007/ul-indent Unordered list indentation [Expected: 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:29:1 error MD010/no-hard-tabs Hard tabs [Column: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:82:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:84:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:94:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:96:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:98:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:108:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:117:139 error MD037/no-space-in-emphasis Spaces inside emphasis markers [Context: "** 工"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:134:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:138:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:146:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:153 error MD040/fenced-code-language Fenced code blocks should have a language specified [Context: "```"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:175:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 2; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:176:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 3; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:187:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:189 error MD028/no-blanks-blockquote Blank line inside blockquote
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:191:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:193:2 error MD009/no-trailing-spaces Trailing spaces [Expected: 0 or 2; Actual: 1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:195 error MD028/no-blanks-blockquote Blank line inside blockquote
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:202 error MD040/fenced-code-language Fenced code blocks should have a language specified [Context: "```"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:237:107 error MD037/no-space-in-emphasis Spaces inside emphasis markers [Context: "** “"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:248:78 error MD037/no-space-in-emphasis Spaces inside emphasis markers [Context: "** “"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:281:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 2; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:316:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 2; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:317:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 3; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:318:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 4; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:319:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 5; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:339:64 error MD037/no-space-in-emphasis Spaces inside emphasis markers [Context: "** 不"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:375:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 2; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:377:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 3; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:393:161 error MD037/no-space-in-emphasis Spaces inside emphasis markers [Context: "** 策"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:422:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 2; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:426:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 3; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:430:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 4; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:434:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 5; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:446:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 2; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:448:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 3; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:454:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 4; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:456:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 5; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:458:1 error MD029/ol-prefix Ordered list item prefix [Expected: 1; Actual: 6; Style: 1/1/1]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:460:93 error MD047/single-trailing-newline Files should end with a single newline character
+.
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:12:18
+-2025年10月18日 15:16
++2025 年 10 月 18 日 15:16
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:63:1
+-而要理解这套流程是如何在AI身上一步步建立起来的，我们不妨从学霸“小明”的成长史说起。
++而要理解这套流程是如何在 AI 身上一步步建立起来的，我们不妨从学霸“小明”的成长史说起。
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:83:1
+-> CoT是第一个、也是最基础的
++> CoT 是第一个、也是最基础的
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:125:34
+-的环节：“原来最新的数据是XX%，主要增长动力来自二线城市，并且某项技术革新是关键变量。现在，我可以基于这些事实进行分析和论证了。”
++的环节：“原来最新的数据是 XX%，主要增长动力来自二线城市，并且某项技术革新是关键变量。现在，我可以基于这些事实进行分析和论证了。”
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:176:18
+-：那个“1500元”的预算，只是一个模糊的概数，你无法信任它，更无法基于它做出任何决策。
++：那个“1500 元”的预算，只是一个模糊的概数，你无法信任它，更无法基于它做出任何决策。
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:196:50
+-动态调整计划(Re-planning)
++动态调整计划 (Re-planning)
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:215:1
+-这时候再回看，Chatbot与Agent的天壤之别已无需多言。
++这时候再回看，Chatbot 与 Agent 的天壤之别已无需多言。
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:295:26
+-：它解释了系统如何通过反馈来达成目标，体现了 Agent “逼近”解决方案的过程。
++：它解释了系统如何通过反馈来达成目标，体现了 Agent“逼近”解决方案的过程。
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:296:33
+-：它解释了信息与不确定性的关系，体现了 Agent “探索”问题空间的过程。
++：它解释了信息与不确定性的关系，体现了 Agent“探索”问题空间的过程。
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:390:123
+-范式会更高效。 这类 Agent 省去了显式的”思考”文本生成环节，直接输出结构化的函数调用指令，显著降低了 token 消耗和端到端延迟，是架构师在设计流程时进行的第一层性能优化。
++范式会更高效。这类 Agent 省去了显式的”思考”文本生成环节，直接输出结构化的函数调用指令，显著降低了 token 消耗和端到端延迟，是架构师在设计流程时进行的第一层性能优化。
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:391:169
+-。 它利用异步 I/O (
++。它利用异步 I/O (
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:400:74
+-Anthropic 最新发布的 “Skills” 功能
++Anthropic 最新发布的“Skills”功能
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:446:10
+-核心思想：”LLM 操作系统” by Andrej Karpathy
++核心思想：”LLM 操作系统”by Andrej Karpathy
+
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-180103-agent-core-logic/lint-input.md:457:58
+-Anthropic 的 “Skills” 功能 (
++Anthropic 的“Skills”功能 (
+
+
+Error: 14, Warning: 0
+AutoCorrect spend time: 24.55ms
+

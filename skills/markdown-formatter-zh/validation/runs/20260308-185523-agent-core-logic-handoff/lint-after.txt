@@ -1,0 +1,44 @@
+markdownlint-cli2 v0.21.0 (markdownlint v0.40.0)
+Finding: /Users/zmz/Projects/Obsidian-Space/Dustless.land/.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md
+Linting: 1 file(s)
+Summary: 36 error(s)
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:14 error MD001/heading-increment Heading levels should only increment by one level at a time [Expected: h2; Actual: h3]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:26:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:29:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:153 error MD040/fenced-code-language Fenced code blocks should have a language specified [Context: "```"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:189 error MD028/no-blanks-blockquote Blank line inside blockquote
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:195 error MD028/no-blanks-blockquote Blank line inside blockquote
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:202 error MD040/fenced-code-language Fenced code blocks should have a language specified [Context: "```"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:421:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:422:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:422 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "- • **简介**: 首次系统性地证明，通过在提示中加入“..."]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:423 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "1. 2\. **思维树 (Tree of Thoughts..."]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:426:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:427:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:427 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "- • **简介**: 将线性的思维链扩展为树状的多路径探索..."]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:428 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "1. 3\. **Reflexion 框架**"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:431:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:432:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:432 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "- • **简介**: 首次将“自我反思/复盘”这一概念框架..."]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:433 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "1. 4\. **ReAct 框架**"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:436:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:437:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:437 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "- • **简介**: 提出了里程碑式的 `Thought ..."]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:438 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "1. 5\. **CodeAct 框架**"]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:441:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:442:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:451:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:451 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "- • **简介**: OpenAI 应用研究负责人撰写的、..."]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:452 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "1. 2\. **核心思想：“LLM 操作系统”by And..."]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:454 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "- • **简介**: Andrej Karpathy (O..."]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:455 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "1. 3\. **主流开发框架：LangGraph & Ll..."]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:458:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:464 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "- • **简介**: 解决多 Agent 协作的核心，在于..."]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:465 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "1. 5\. **复杂工具的智能编排 (Intelligen..."]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:467 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "- • **简介**: 强大的 Agent 应能为达成一个复..."]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:468 error MD032/blanks-around-lists Lists should be surrounded by blank lines [Context: "1. 6\. **社会行为涌现：斯坦福的“西部世界小镇” (..."]
+.agents/skills/markdown-formatter-zh/validation/runs/20260308-185523-agent-core-logic-handoff/fix-input.md:471:2 error MD010/no-hard-tabs Hard tabs [Column: 2]
+[32m.[39m
+No issues found.
+AutoCorrect spend time: [90m20.548ms[39m
+
